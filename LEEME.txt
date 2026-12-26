@@ -1,0 +1,13 @@
+DULCE GESTION - version instalable, con Gemini, Qwen y Gemma
+
+1) En el iPhone abri la direccion en Safari > Compartir > Agregar a pantalla de inicio.
+   En Android, abrila en Chrome y toca Instalar. Usa siempre el icono.
+2) Para traer tus datos: guarda una copia en la app anterior y, en la nueva,
+   Mas > Configuracion > Copias de seguridad > Restaurar desde un archivo.
+3) Mas > Configuracion > Inteligencia artificial: carga la clave de Gemini y descarga Qwen.
+
+La pagina es publica, pero esta vacia: tus datos y tu clave quedan solo en tu celular.
+Guarda copias seguido en iCloud Drive o Google Drive.
+Si cambia la direccion o se borra este repositorio, la app ya no se actualiza: guarda una copia antes.
+
+El motor de IA local es wllama / llama.cpp (licencia MIT, ver ia/LICENCIA-wllama.txt).
